@@ -1,0 +1,22 @@
+{"model": "yolox_s_Q1_s0", "reference": "original with opset field 13", "n_images": 2, "max_abs_diff": 0.0, "fix_sha256": "939bf864d0826cde59ab6a70dedf6acc4a81ace57f9b0b810c606b071aaebad2"}
+{"model": "yolox_s_Q2_s0", "reference": "original with opset field 13", "n_images": 2, "max_abs_diff": 0.0, "fix_sha256": "c92645b3156428034395427a9b6c4f427bdd0d7c31aff1934c2d6d062e920b79"}
+{"model": "yolox_s_Q3_s0", "reference": "original with opset field 13", "n_images": 2, "max_abs_diff": 0.0, "fix_sha256": "009d114cd27bfc2aa713d8375b11d52ae573c5d1a55987b552b61625148d883c"}
+{"model": "yolox_s_Q4_s0", "reference": "original with opset field 13", "n_images": 2, "max_abs_diff": 0.0, "fix_sha256": "fbb671682e84c9266698ac647736d475bca5d74da7fc006f322d71783b73d12f"}
+{"model": "yolox_s_Q3_s1", "reference": "original with opset field 13", "n_images": 2, "max_abs_diff": 0.0, "fix_sha256": "5e386b001d9b5aebbdca9d5a77a000557d764277d901492ec2e13eda2043dccd"}
+{"model": "yolox_s_Q3_s2", "reference": "original with opset field 13", "n_images": 2, "max_abs_diff": 0.0, "fix_sha256": "2c9f72d2f18527b81f4ee48e989741144d0ac16647787c8b923a7e718d07e965"}
+{"model": "yolox_s_Q3_s0_exhead", "reference": "original with opset field 13", "n_images": 2, "max_abs_diff": 0.0, "fix_sha256": "37f9184dcd47a8f3f7a1d5aa0c7b754b14389012108d63074d613cfe213241bf"}
+{"model": "yolox_s_Q3_s0_exneckhead", "reference": "original with opset field 13", "n_images": 2, "max_abs_diff": 0.0, "fix_sha256": "6ac911d0033b998110997f433060144ac7d666043216a484d3ff390084213588"}
+{"model": "rtdetrv2_r18_Q1_s0", "reference": "original", "n_images": 2, "max_abs_diff": 0.0, "fix_sha256": "f761c6cbf590b36b97b79f3d8f4207e871c69a52eb5f6d3363e7df58de37b422"}
+{"model": "rtdetrv2_r18_Q2_s0", "reference": "original", "n_images": 2, "max_abs_diff": 0.0, "fix_sha256": "e0af2b1b4aa0e4662c7cee1869ec4d06353aec6b8d04c485b18eaf4a04d0d980"}
+{"model": "rtdetrv2_r18_Q3_s0", "reference": "original", "n_images": 2, "max_abs_diff": 0.0, "fix_sha256": "1277cb3d733df70b76f226f1f3907be16df2681a9f91abf913134abbe858fdcf"}
+{"model": "rtdetrv2_r18_Q4_s0", "reference": "original", "n_images": 2, "max_abs_diff": 0.0, "fix_sha256": "adaf395a15acc056acc45d3f1ffb6882ac00aa276fb889229f6d3c62e0ed91ae"}
+{"model": "rtdetrv2_r18_Q3_s1", "reference": "original", "n_images": 2, "max_abs_diff": 0.0, "fix_sha256": "4a77df0773bfcb4bc38f4859f43633b20b986070322466a072ef09fb3da9a787"}
+{"model": "rtdetrv2_r18_Q3_s2", "reference": "original", "n_images": 2, "max_abs_diff": 0.0, "fix_sha256": "03186a228cf2b26e956c639b4bb4bdc4ef00de6aec9e0b4e894a1cfbdd2db1e6"}
+{"model": "rtdetrv2_r18_Q3_s0_exhead", "reference": "original", "n_images": 2, "max_abs_diff": 0.0, "fix_sha256": "c6aa66341f968e7d2ae3ecd525585e1ac40e79b58eb79a316aa2ae486449f2b1"}
+{"model": "rtdetrv2_r18_Q3_s0_exneckhead", "reference": "original", "n_images": 2, "max_abs_diff": 0.0, "fix_sha256": "e0c43ced4dc0dfda3dd5385e0bb9227c000843fb0662b97d44148da9b212af31"}
+{"model": "retinanet_v2_Q1_s0", "reference": "original", "n_images": 2, "max_abs_diff": 0.0, "fix_sha256": "4536238402b21944e77c32e637208852feacef8002f75398c95e0aa6a69401a7"}
+{"model": "retinanet_v2_Q2_s0", "reference": "original", "n_images": 2, "max_abs_diff": 0.0, "fix_sha256": "9fdbeeaf01a82d62a25b41a257e919838901e002e4916149fdbced2c851582f9"}
+{"model": "retinanet_v2_Q3_s0", "reference": "original", "n_images": 2, "max_abs_diff": 0.0, "fix_sha256": "4683e57d16ddd9ba2a14cbf22e6190f7d1316e0e462edf99d0660d73ebf01388"}
+{"model": "retinanet_v2_Q4_s0", "reference": "original", "n_images": 2, "max_abs_diff": 0.0, "fix_sha256": "03ae2f1210cf96d0aa3c059681844dba5e92b517dabe9b4d42d5eb63ad2e1cbd"}
+{"model": "retinanet_v2_Q3_s1", "reference": "original", "n_images": 2, "max_abs_diff": 0.0, "fix_sha256": "7b5729210f100d86bb5f34a3bca32d8bad2b6b3977b74ea456e87c5d84f62db5"}
+{"model": "retinanet_v2_Q3_s2", "reference": "original", "n_images": 2, "max_abs_diff": 0.0, "fix_sha256": "ff56d963751ac5685b164fecee7a678fa0715b00f12000f1c17156c51a1fed27"}

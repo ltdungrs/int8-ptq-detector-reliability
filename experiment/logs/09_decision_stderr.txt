@@ -1,0 +1,16 @@
+./scripts/h30_decision.py:263: RuntimeWarning: Mean of empty slice
+  res = {"point": pt, "n_rep_finite": int(len(r)), "split_mean": float(np.nanmean(per)), "split_sd": float(np.nanstd(per, ddof=1)),
+<WORKDIR>/venv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1997: RuntimeWarning: Degrees of freedom <= 0 for slice.
+  var = nanvar(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+Traceback (most recent call last):
+  File "./scripts/h30_decision.py", line 462, in <module>
+    main()
+  File "./scripts/h30_decision.py", line 343, in main
+    evaluate(f"{det}/{cfg}", det, cfg, "fp32")
+  File "./scripts/h30_decision.py", line 330, in evaluate
+    D["comparisons"][name] = {"det": det, "m": m_cfg, "ref": r_cfg, **{k: ev.summary(k) for k in keys}}
+                                                                          ^^^^^^^^^^^^^
+  File "./scripts/h30_decision.py", line 259, in summary
+    pt = self.split_point[DEC_SPLIT][k]
+         ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+KeyError: 'cov_coord_m'

@@ -1,0 +1,9 @@
+\begin{table}[t]\centering\small\caption{Outcome of the frozen decision rule (specification SHA256 prefix 617c68119c5a). Both runs use the same decision script (the D7 copy of the frozen script, which only adds guards for statistics that cannot be computed on collapsed outputs) and identical thresholds; they differ only in the RT-DETRv2 Q1--Q4 files.}\label{tab:crit}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.40\linewidth}>{\raggedright\arraybackslash}p{0.24\linewidth}>{\raggedright\arraybackslash}p{0.26\linewidth}}\toprule Criterion & Naive full-graph PTQ (run D7) & D8 (RT-DETRv2 re-quantized)\\\midrule
+Eligible set $E$ ($|\Delta$mAP$|\le1$) & 0 members & RT-DETRv2-R18 Q2\\
+H-P1 (calibration loss in $\ge$3 configs over $\ge$2 detectors) & false & false\\
+H-P2 (small-object DiD at Q3) & false & false\\
+F5 (residual after temperature scaling / width) & false & false\\
+NO\_GO (TOST equivalence in $\ge$2 detectors) & false & false\\
+Label & INCONCLUSIVE (treated as GO\_WEAK) & INCONCLUSIVE (treated as GO\_WEAK)\\
+\bottomrule\end{tabular}\end{table}

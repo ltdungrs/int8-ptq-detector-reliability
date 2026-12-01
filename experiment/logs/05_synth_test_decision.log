@@ -1,0 +1,4 @@
+Fri Nov 27 18:00:06 UTC 2026
+5382201a27f57a1aa4523be200e33d8502939add46aae707614181a3a6ccd7f9  h30_decision.py
+{"decision": "GO_WEAK", "H-P1": false, "H-P2": false, "F5": true, "NO_GO": true, "E": ["yolox_s/Q1_s0", "yolox_s/Q2_s0", "yolox_s/Q3_s0", "yolox_s/Q4_s0", "yolox_s/Q5_s0", "rtdetrv2_r18/Q1_s0", "rtdetrv2_r18/Q2_s0", "rtdetrv2_r18/Q3_s0", "rtdetrv2_r18/Q4_s0", "rtdetrv2_r18/Q5_s0"], "runtime_s": 84.6}
+ 

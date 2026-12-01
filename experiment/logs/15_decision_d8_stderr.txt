@@ -1,0 +1,4 @@
+./scripts/h30_decision_d7.py:265: RuntimeWarning: Mean of empty slice
+  res = {"point": pt, "n_rep_finite": int(len(r)), "split_mean": float(np.nanmean(per)), "split_sd": float(np.nanstd(per, ddof=1)),
+<WORKDIR>/venv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1997: RuntimeWarning: Degrees of freedom <= 0 for slice.
+  var = nanvar(a, axis=axis, dtype=dtype, out=out, ddof=ddof,

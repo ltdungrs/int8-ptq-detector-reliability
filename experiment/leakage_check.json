@@ -1,0 +1,111 @@
+{
+ "n_val_files": 5000,
+ "n_sptq_union": 1527,
+ "n_sptq_sha": 1527,
+ "sptq_download_errors": 0,
+ "check1_imageid_sptq_x_val": 0,
+ "check2_sha256_sptq_x_val": 0,
+ "check3_splits": {
+  "split_100.json": {
+   "cal": 2476,
+   "test": 2476,
+   "intersection": 0
+  },
+  "split_101.json": {
+   "cal": 2476,
+   "test": 2476,
+   "intersection": 0
+  },
+  "split_102.json": {
+   "cal": 2476,
+   "test": 2476,
+   "intersection": 0
+  },
+  "split_103.json": {
+   "cal": 2476,
+   "test": 2476,
+   "intersection": 0
+  },
+  "split_104.json": {
+   "cal": 2476,
+   "test": 2476,
+   "intersection": 0
+  },
+  "split_105.json": {
+   "cal": 2476,
+   "test": 2476,
+   "intersection": 0
+  },
+  "split_106.json": {
+   "cal": 2476,
+   "test": 2476,
+   "intersection": 0
+  },
+  "split_107.json": {
+   "cal": 2476,
+   "test": 2476,
+   "intersection": 0
+  },
+  "split_108.json": {
+   "cal": 2476,
+   "test": 2476,
+   "intersection": 0
+  },
+  "split_109.json": {
+   "cal": 2476,
+   "test": 2476,
+   "intersection": 0
+  },
+  "split_110.json": {
+   "cal": 2476,
+   "test": 2476,
+   "intersection": 0
+  },
+  "split_111.json": {
+   "cal": 2476,
+   "test": 2476,
+   "intersection": 0
+  },
+  "split_112.json": {
+   "cal": 2476,
+   "test": 2476,
+   "intersection": 0
+  },
+  "split_113.json": {
+   "cal": 2476,
+   "test": 2476,
+   "intersection": 0
+  },
+  "split_114.json": {
+   "cal": 2476,
+   "test": 2476,
+   "intersection": 0
+  },
+  "split_115.json": {
+   "cal": 2476,
+   "test": 2476,
+   "intersection": 0
+  },
+  "split_116.json": {
+   "cal": 2476,
+   "test": 2476,
+   "intersection": 0
+  },
+  "split_117.json": {
+   "cal": 2476,
+   "test": 2476,
+   "intersection": 0
+  },
+  "split_118.json": {
+   "cal": 2476,
+   "test": 2476,
+   "intersection": 0
+  },
+  "split_119.json": {
+   "cal": 2476,
+   "test": 2476,
+   "intersection": 0
+  }
+ },
+ "PASS": true
+}

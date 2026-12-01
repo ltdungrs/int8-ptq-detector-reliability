@@ -1,0 +1,3 @@
+{"step": "d8 quant Q4_s0_d8", "rc": 0, "s": 645.4, "at": "2026-11-30 03:03:18", "tail": "calib (512, 3, 640, 640) prep_s 0.0\nnodes 566 excluded 22\nD8 finite-mask on 486 Reduce nodes\nwrote <DATA_ROOT>/onnx/rtdetrv2_r18_Q4_s0_d8.onnx 22736822 total_s 644.4\n"}
+{"step": "d8 fixqdq Q4_s0_d8", "rc": 0, "s": 1.2, "at": "2026-11-30 03:03:19", "tail": "{\"src\": \"<DATA_ROOT>/onnx/rtdetrv2_r18_Q4_s0_d8.onnx\", \"src_sha256\": \"185af669bd40d5dacc42efbb9e5fb3b8d3e0b4719be481a61659f8739fc9dc33\", \"folded_int32_dq\": 100, \"axis0_set\": 0, \"opset_from\": null, \"dst\": \"<DATA_ROOT>/onnx_fix/rtdetrv2_r18_Q4_s0_d8.onnx\", \"dst_sha256\": \"586dc7d991fd0d15cd9011b2d43f852a808319fef2ae4a155fba3009bab7810f\"}\n"}
+D8_STAGE quant Q4_s0_d8 ok

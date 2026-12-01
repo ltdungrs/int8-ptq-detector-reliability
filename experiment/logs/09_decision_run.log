@@ -1,0 +1,5 @@
+Sun Nov 29 06:04:21 UTC 2026
+expected script sha256 5382201a27f57a1aa4523be200e33d8502939add46aae707614181a3a6ccd7f9 (env.json decision_script_sha256, commit 9d98a11f)
+5382201a27f57a1aa4523be200e33d8502939add46aae707614181a3a6ccd7f9  ./scripts/h30_decision.py
+cmd: nice -n 19 ~/h30/venv/bin/python scripts/h30_decision.py --raw raw --ann <DATASETS>/COCO/annotations/instances_val2017.json --splits splits --out metrics/decision.json
+rc=1 end Sun Nov 29 06:49:19 UTC 2026
